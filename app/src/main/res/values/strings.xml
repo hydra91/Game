@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">NeonPoly</string>
+    <string name="tagline_cyber_monopoly">METROPOLIS EKONOMI REAL-TIME 3D</string>
+    <string name="action_continue_match">Lanjutkan Pertandingan</string>
+    <string name="action_start_new_match">Mulai Permainan Baru</string>
+    <string name="action_history_rankings">Riwayat &amp; Peringkat</string>
+    <string name="action_roll_dice">Lempar Dadu 3D</string>
+    <string name="action_open_market">Bursa &amp; Kurs</string>
+    <string name="action_end_turn">Akhiri Giliran</string>
+    <string name="label_mode_solo">Solo vs AI Bot</string>
+    <string name="label_mode_pass_play">Pass &amp; Play Lokal</string>
+    <string name="label_back">Kembali</string>
+    <string name="cd_back">Kembali ke layar sebelumnya</string>
+    <string name="cd_history">Buka riwayat pertandingan</string>
+    <string name="cd_camera_reset">Reset sudut kamera 3D</string>
+    <string name="cd_camera_follow">Ikuti token pemain aktif</string>
+    <string name="cd_camera_top">Ganti tampilan 3D atau atas</string>
+    <string name="cd_market_drawer">Buka bursa saham properti dan kurs valuta</string>
+    <string name="cd_lobby_hero">Ilustrasi kota korporasi futuristik neon</string>
+    <string name="empty_history_title">Belum Ada Rekor Taipan</string>
+    <string name="empty_history_subtitle">Selesaikan satu pertandingan NeonPoly untuk mencatat kekayaan bersih tertinggi dan riwayat kemenangan Anda.</string>
+</resources>

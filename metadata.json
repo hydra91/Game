@@ -1,0 +1,6 @@
+{
+  "name": "NeonPoly",
+  "description": "Game Monopoli modern 3D interaktif dengan bursa saham properti dan nilai tukar real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
